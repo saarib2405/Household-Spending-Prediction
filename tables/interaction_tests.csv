@@ -1,0 +1,5 @@
+"interaction","df","F","p","dBIC"
+"log_income:tenure",3,15,1.04e-09,-19.9
+"log_income:educ",3,2.35,0.0704,18
+"fam_size:tenure",3,3.1,0.0255,15.8
+"log_income:urban",1,2.46,0.117,5.9

@@ -1,0 +1,11 @@
+"model","n_terms","cv_rmse","typical_error_factor"
+"M1: log income only",1,0.5121,1.669
+"Full, linear income",20,0.4721,1.603
+"Full, spline income",22,0.4625,1.588
+"Stepwise AIC",20,0.4624,1.588
+"Stepwise BIC",17,0.4625,1.588
+"Stepwise BIC + log_income:tenure",20,0.4608,1.585
+"Ridge (lambda.min)",22,0.4645,1.591
+"Lasso (lambda.min)",21,0.4625,1.588
+"Lasso (lambda.1se)",17,0.4684,1.597
+"Elastic net 0.5",21,0.4625,1.588

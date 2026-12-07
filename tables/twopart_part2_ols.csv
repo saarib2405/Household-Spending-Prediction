@@ -1,0 +1,55 @@
+"category","term","estimate","se_hc3","pct_effect","p"
+"Apparel & services","(Intercept)",4.8369,0.2173,12507.51,2.62e-102
+"Apparel & services","ns(log_income, df = 3)1",0.8929,0.1343,144.22,3.42e-11
+"Apparel & services","ns(log_income, df = 3)2",0.4749,0.4697,60.78,0.312
+"Apparel & services","ns(log_income, df = 3)3",1.4772,0.1861,338.09,2.83e-15
+"Apparel & services","fam_size",0.1701,0.0152,18.54,1.15e-28
+"Apparel & services","earners",-0.0647,0.0269,-6.27,0.0161
+"Apparel & services","age_c",-0.0078,0.0013,-0.77,2.25e-09
+"Apparel & services","educSome college/Assoc",0.0722,0.0508,7.49,0.155
+"Apparel & services","educBachelor",0.0426,0.05,4.35,0.394
+"Apparel & services","educGraduate",0.1614,0.0566,17.51,0.00438
+"Apparel & services","tenureOwner, mortgage",0.0034,0.0478,0.34,0.943
+"Apparel & services","tenureOwner, no mortgage",-0.0425,0.0543,-4.16,0.434
+"Apparel & services","tenureOther",-0.1116,0.1863,-10.56,0.549
+"Apparel & services","vehicles_cap",0.0203,0.019,2.05,0.286
+"Apparel & services","regionNortheast",0.1387,0.0514,14.88,0.00701
+"Apparel & services","regionMidwest",0.0886,0.0518,9.26,0.0875
+"Apparel & services","regionWest",0.1251,0.0448,13.32,0.0053
+"Apparel & services","regionSuppressed",0.0088,0.0944,0.88,0.926
+"Furnishings & equipment","(Intercept)",5.2553,0.2879,19058.26,5.97e-70
+"Furnishings & equipment","ns(log_income, df = 3)1",0.6431,0.2191,90.24,0.00337
+"Furnishings & equipment","ns(log_income, df = 3)2",-0.3791,0.6452,-31.55,0.557
+"Furnishings & equipment","ns(log_income, df = 3)3",1.2317,0.347,242.72,0.000393
+"Furnishings & equipment","fam_size",0.0749,0.0301,7.77,0.013
+"Furnishings & equipment","earners",-0.1595,0.0521,-14.74,0.00224
+"Furnishings & equipment","age_c",-0.0048,0.0022,-0.47,0.0338
+"Furnishings & equipment","educSome college/Assoc",-0.0096,0.0936,-0.95,0.918
+"Furnishings & equipment","educBachelor",0.0118,0.0952,1.19,0.901
+"Furnishings & equipment","educGraduate",0.1051,0.1076,11.08,0.329
+"Furnishings & equipment","tenureOwner, mortgage",0.4131,0.0887,51.15,3.35e-06
+"Furnishings & equipment","tenureOwner, no mortgage",0.3476,0.101,41.57,0.000588
+"Furnishings & equipment","tenureOther",0.205,0.2741,22.76,0.454
+"Furnishings & equipment","vehicles_cap",0.0991,0.0354,10.41,0.00519
+"Furnishings & equipment","regionNortheast",0.1263,0.1003,13.47,0.208
+"Furnishings & equipment","regionMidwest",0.1427,0.1003,15.34,0.155
+"Furnishings & equipment","regionWest",0.0565,0.0853,5.81,0.508
+"Furnishings & equipment","regionSuppressed",-0.0079,0.176,-0.78,0.964
+"Food away from home","(Intercept)",6.1126,0.1761,45050.97,2.06e-229
+"Food away from home","ns(log_income, df = 3)1",0.8065,0.1115,124.01,5.74e-13
+"Food away from home","ns(log_income, df = 3)2",1.0824,0.3744,195.18,0.00386
+"Food away from home","ns(log_income, df = 3)3",1.7597,0.1504,481.05,4.41e-31
+"Food away from home","fam_size",0.022,0.0151,2.23,0.144
+"Food away from home","earners",0.0435,0.0245,4.45,0.0757
+"Food away from home","age_c",-0.007,0.0011,-0.69,2.37e-10
+"Food away from home","educSome college/Assoc",0.0076,0.0423,0.76,0.858
+"Food away from home","educBachelor",0.0912,0.0438,9.55,0.0375
+"Food away from home","educGraduate",0.1933,0.0518,21.32,0.000192
+"Food away from home","tenureOwner, mortgage",0.0617,0.0427,6.36,0.149
+"Food away from home","tenureOwner, no mortgage",0.1532,0.0465,16.55,0.00101
+"Food away from home","tenureOther",0.1634,0.1423,17.75,0.251
+"Food away from home","vehicles_cap",0.0588,0.0159,6.06,0.000217
+"Food away from home","regionNortheast",-0.0484,0.0458,-4.72,0.291
+"Food away from home","regionMidwest",-0.014,0.0463,-1.39,0.763
+"Food away from home","regionWest",0.1092,0.0379,11.54,0.00402
+"Food away from home","regionSuppressed",-0.2206,0.0752,-19.8,0.00337

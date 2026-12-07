@@ -1,0 +1,19 @@
+"term","estimate","se_hc3","p_hc3","pct_effect"
+"(Intercept)",8.4888,0.0831,0,485915.3661
+"ns(log_income, df = 3)1",1.1995,0.0555,0,231.8294
+"ns(log_income, df = 3)2",1.7821,0.1785,0,494.2184
+"ns(log_income, df = 3)3",2.0917,0.0779,0,709.899
+"fam_size",0.0543,0.0063,0,5.5844
+"earners",-0.0397,0.0111,3e-04,-3.896
+"age_c",-0.0016,5e-04,0.0017,-0.164
+"educSome college/Assoc",0.0732,0.0195,2e-04,7.5982
+"educBachelor",0.1508,0.0205,0,16.282
+"educGraduate",0.2527,0.0244,0,28.7483
+"tenureOwner, mortgage",0.0552,0.019,0.0037,5.673
+"tenureOwner, no mortgage",-0.0688,0.022,0.0018,-6.6498
+"tenureOther",-0.4397,0.0789,0,-35.5779
+"vehicles_cap",0.1147,0.008,0,12.1516
+"regionNortheast",0.0863,0.0206,0,9.0134
+"regionMidwest",0.0303,0.0233,0.1946,3.0752
+"regionWest",0.1163,0.0179,0,12.3388
+"regionSuppressed",-0.0788,0.0342,0.0213,-7.5769

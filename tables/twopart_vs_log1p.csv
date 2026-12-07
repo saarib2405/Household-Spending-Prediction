@@ -1,0 +1,4 @@
+"category","RMSE_twopart","RMSE_log1p","MAE_twopart","MAE_log1p","mean_actual","mean_pred_twopart","mean_pred_log1p"
+"Apparel & services",580,840,292,449,351,359,576
+"Furnishings & equipment",1381,1514,628,780,494,504,730
+"Food away from home",1541,2722,925,1755,1349,1393,2511

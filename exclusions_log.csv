@@ -1,0 +1,5 @@
+"step","n_remaining","n_dropped"
+"Raw file",4354,NA
+"Drop income <= 0 (FINCBTXM)",4345,9
+"Drop missing in model variables",4345,0
+"Drop income < $1,000 (implausible, high leverage)",4333,12

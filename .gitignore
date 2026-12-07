@@ -1,0 +1,12 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Deployment metadata (lives in the separate deploy folder)
+rsconnect/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
