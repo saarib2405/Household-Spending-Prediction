@@ -45,7 +45,3 @@ shiny::runApp("app")
 ## Data
 
 U.S. Bureau of Labor Statistics, Consumer Expenditure Surveys, Public Use Microdata: <https://www.bls.gov/cex/pumd.htm>. Standard-error method: <https://www.bls.gov/cex/ce-standarderrors.htm>.
-
-## Author
-
-Syed Saarib Rasheed — MS Applied Statistics & Data Science, UT Arlington
